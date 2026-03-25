@@ -1,0 +1,14 @@
+
+# ========================
+# General / OS
+# ========================
+.vs/
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+
+# Env files (root level)
+.env
+.env.local
